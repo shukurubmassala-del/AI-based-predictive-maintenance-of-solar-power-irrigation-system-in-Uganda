@@ -1,0 +1,8 @@
+{
+  "name": "SolarPump Guard",
+  "description": "Predictive maintenance digital twin for a solar-powered irrigation system in Uganda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
